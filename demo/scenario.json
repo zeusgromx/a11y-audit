@@ -1,0 +1,11 @@
+{
+  "baslik": "a11y-audit",
+  "adimlar": [
+    { "tur": "kart", "baslik": "a11y-audit", "satirlar": ["Find and fix accessibility barriers in your code", "Claude Code skill · 15 WCAG 2.2 checks · fix playbook · keyboard + screen reader checklist"], "sure": 2.5 },
+    { "tur": "komut", "goster": "node scan.mjs examples/broken-shop --short", "calistir": ["node", "plugins/a11y-audit/skills/a11y-audit/scripts/scan.mjs", "examples/broken-shop", "--short", "--color"], "bekle": 5 },
+    { "tur": "kart", "baslik": "The skill fixes them", "satirlar": ["alt text · labels · real <button>s · aria-label on icon buttons · lang · <title>", "visible :focus-visible · zoom allowed · 4.5:1 contrast · h1 → h2 → h3 · iframe title", "(examples/fixed-shop)"], "sure": 3.5 },
+    { "tur": "komut", "goster": "node scan.mjs examples/fixed-shop --short", "calistir": ["node", "plugins/a11y-audit/skills/a11y-audit/scripts/scan.mjs", "examples/fixed-shop", "--short", "--color"], "bekle": 3, "temizle": true },
+    { "tur": "komut", "goster": "node demo/compare.mjs   # Lighthouse, measured", "calistir": ["node", "demo/compare.mjs", "--color"], "bekle": 6, "temizle": true },
+    { "tur": "kart", "baslik": "/plugin marketplace add zeusgromx/a11y-audit", "satirlar": ["then ask your agent: \"Make this site accessible (WCAG 2.2 AA).\""], "sure": 3 }
+  ]
+}

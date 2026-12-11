@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo" onclick="location.href='/'">Northwind Goods</div>
+    <nav>
+      <a href="/shop">Shop</a>
+      <a href="/cart"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 4h2l2 11h11l2-8H7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <button class="menu"><span class="icon-menu"></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-title">Autumn sale</div>
+      <p class="hero-sub">Up to 40% off wool, linen and leather goods until Sunday.</p>
+      <span class="badge">Free shipping over $50</span>
+    </section>
+
+    <h3>Featured products</h3>
+    <ul class="grid">
+      <li class="card"><img src="img/p1.svg" width="300" height="300"><h5>Wool scarf</h5><p class="price">$49</p><a href="/p/1">Read more</a></li>
+      <li class="card"><img src="img/p2.svg" width="300" height="300"><h5>Linen shirt</h5><p class="price">$68</p><a href="/p/2">Read more</a></li>
+      <li class="card"><img src="img/p3.svg" width="300" height="300"><h5>Leather wallet</h5><p class="price">$39</p><a href="/p/3">Read more</a></li>
+      <li class="card"><img src="img/p4.svg" width="300" height="300"><h5>Canvas tote</h5><p class="price">$29</p><a href="/p/4">Read more</a></li>
+    </ul>
+
+    <form class="newsletter" action="/subscribe">
+      <h4>Get 10% off your first order</h4>
+      <input type="email" name="email" placeholder="Your email">
+      <select name="topic"><option>Everything</option><option>Only sales</option></select>
+      <div class="btn" onclick="this.closest('form').submit()">Subscribe</div>
+    </form>
+
+    <iframe src="map.html" width="600" height="200"></iframe>
+  </main>
+
+  <footer>
+    <a href="/terms" tabindex="1">Terms</a>
+    <a href="/help" aria-hidden="true">Help</a>
+    <p class="fine">© 2026 Northwind Goods</p>
+  </footer>
+</body>
+</html>

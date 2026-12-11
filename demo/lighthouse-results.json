@@ -1,0 +1,78 @@
+{
+  "tool": "lighthouse@13.8.0",
+  "date": "2026-12-11",
+  "category": "accessibility",
+  "sites": {
+    "broken-shop": {
+      "score": 32,
+      "passed": 6,
+      "failed": [
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "items": 1
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "items": 1
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "items": 7
+        },
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "items": 1
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "items": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "items": 1
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "items": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "items": 4
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "items": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "items": 1
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "items": 1
+        },
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "items": 1
+        }
+      ]
+    },
+    "fixed-shop": {
+      "score": 100,
+      "passed": 25,
+      "failed": []
+    }
+  }
+}

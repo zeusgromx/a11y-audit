@@ -1,0 +1,11 @@
+{
+  "name": "a11y-audit-repo",
+  "private": true,
+  "type": "module",
+  "description": "Repo scripts. The skill and scanner live in plugins/a11y-audit.",
+  "scripts": {
+    "test": "node --test test/scan.test.mjs",
+    "scan": "node plugins/a11y-audit/skills/a11y-audit/scripts/scan.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

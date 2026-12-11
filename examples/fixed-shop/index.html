@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autumn sale – Northwind Goods</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="/">Northwind Goods</a>
+    <nav aria-label="Main">
+      <a href="/shop">Shop</a>
+      <a href="/cart" aria-label="Cart"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="22" height="22"><path d="M3 4h2l2 11h11l2-8H7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false"><span class="icon-menu" aria-hidden="true"></span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 class="hero-title">Autumn sale</h1>
+      <p class="hero-sub">Up to 40% off wool, linen and leather goods until Sunday.</p>
+      <span class="badge">Free shipping over $50</span>
+    </section>
+
+    <h2>Featured products</h2>
+    <ul class="grid">
+      <li class="card"><img src="img/p1.svg" width="300" height="300" alt="Rust-orange wool scarf, folded"><h3>Wool scarf</h3><p class="price">$49</p><a href="/p/1">Details<span class="sr-only"> for Wool scarf</span></a></li>
+      <li class="card"><img src="img/p2.svg" width="300" height="300" alt="Teal linen shirt"><h3>Linen shirt</h3><p class="price">$68</p><a href="/p/2">Details<span class="sr-only"> for Linen shirt</span></a></li>
+      <li class="card"><img src="img/p3.svg" width="300" height="300" alt="Indigo leather wallet"><h3>Leather wallet</h3><p class="price">$39</p><a href="/p/3">Details<span class="sr-only"> for Leather wallet</span></a></li>
+      <li class="card"><img src="img/p4.svg" width="300" height="300" alt="Ochre canvas tote bag"><h3>Canvas tote</h3><p class="price">$29</p><a href="/p/4">Details<span class="sr-only"> for Canvas tote</span></a></li>
+    </ul>
+
+    <form class="newsletter" action="/subscribe">
+      <h2>Get 10% off your first order</h2>
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" autocomplete="email" placeholder="you@example.com">
+      <label for="topic">Emails about</label>
+      <select id="topic" name="topic"><option>Everything</option><option>Only sales</option></select>
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+
+    <iframe src="map.html" width="600" height="200" title="Store location map"></iframe>
+  </main>
+
+  <footer>
+    <a href="/terms">Terms</a>
+    <a href="/help">Help</a>
+    <p class="fine">© 2026 Northwind Goods</p>
+  </footer>
+</body>
+</html>

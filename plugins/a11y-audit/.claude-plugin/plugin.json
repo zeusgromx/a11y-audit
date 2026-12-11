@@ -1,0 +1,10 @@
+{
+  "name": "a11y-audit",
+  "version": "0.1.0",
+  "description": "Accessibility audit skill: 15 static WCAG 2.2 checks, a fix playbook, and a keyboard + screen reader + axe verification workflow.",
+  "author": { "name": "zeusgromx" },
+  "homepage": "https://github.com/zeusgromx/a11y-audit",
+  "repository": "https://github.com/zeusgromx/a11y-audit",
+  "license": "MIT",
+  "keywords": ["accessibility", "a11y", "wcag", "wcag22", "eaa", "ada", "lighthouse", "axe", "skill"]
+}

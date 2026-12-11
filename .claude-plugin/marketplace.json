@@ -1,0 +1,12 @@
+{
+  "name": "a11y-audit",
+  "owner": { "name": "zeusgromx" },
+  "metadata": { "description": "Accessibility (WCAG 2.2) audit and fixes for AI coding agents." },
+  "plugins": [
+    {
+      "name": "a11y-audit",
+      "source": "./plugins/a11y-audit",
+      "description": "Finds and fixes WCAG 2.2 barriers in your code: missing alt text and labels, unnamed buttons, keyboard traps, focus, contrast, zoom, headings."
+    }
+  ]
+}
